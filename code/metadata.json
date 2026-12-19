@@ -1,0 +1,6 @@
+{
+  "name": "My Assistant",
+  "description": "Offline-first personal voice assistant for reminders, alarms, and timers with native Clock and system assist integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
